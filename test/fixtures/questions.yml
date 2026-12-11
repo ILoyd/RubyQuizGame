@@ -1,21 +1,358 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
-one:
-  text: MyString
-  answer1: MyString
-  answer2: MyString
-  answer3: MyString
-  answer4: MyString
-  correct_answer: 1
-  category: MyString
-  difficulty: MyString
+# --- FILM ---
+film_1:
+  text: "Hol lakik Spongyabob?"
+  answer1: "Egy kő alatt"
+  answer2: "Egy levegővel teli házban"
+  answer3: "Egy ananászban"
+  answer4: "Egy moai-fejben"
+  correct_answer: 3
+  category: film
+  difficulty: easy
 
-two:
-  text: MyString
-  answer1: MyString
-  answer2: MyString
-  answer3: MyString
-  answer4: MyString
+film_2:
+  text: "Melyik stúdió készítette a Toy Story című animációs filmet?"
+  answer1: "DreamWorks"
+  answer2: "Pixar"
+  answer3: "Illumination"
+  answer4: "Studio Ghibli"
+  correct_answer: 2
+  category: film
+  difficulty: easy
+
+film_3:
+  text: "Ki rendezte az Eredet (Inception) című filmet?"
+  answer1: "Christopher Nolan"
+  answer2: "Denis Villeneuve"
+  answer3: "Ridley Scott"
+  answer4: "David Fincher"
   correct_answer: 1
-  category: MyString
-  difficulty: MyString
+  category: film
+  difficulty: medium
+
+film_4:
+  text: "Melyik évben mutatták be az első Csillagok háborúja (Egy új remény) filmet?"
+  answer1: "1975"
+  answer2: "1980"
+  answer3: "1983"
+  answer4: "1977"
+  correct_answer: 4
+  category: film
+  difficulty: medium
+
+film_5:
+  text: "Melyik volt az első nem angol nyelvű film, amely elnyerte a legjobb filmnek járó Oscar-díjat?"
+  answer1: "Roma"
+  answer2: "Élősködők"
+  answer3: "Az élet szép"
+  answer4: "Tigris és sárkány"
+  correct_answer: 2
+  category: film
+  difficulty: hard
+
+# --- SPORT ---
+sport_1:
+  text: "Hány játékos van egyszerre a pályán egy labdarúgócsapatban a kezdéskor?"
+  answer1: "9"
+  answer2: "10"
+  answer3: "11"
+  answer4: "12"
+  correct_answer: 3
+  category: sport
+  difficulty: easy
+
+sport_2:
+  text: "Hány méter hosszú egy szabványos olimpiai úszómedence?"
+  answer1: "25 méter"
+  answer2: "50 méter"
+  answer3: "75 méter"
+  answer4: "100 méter"
+  correct_answer: 2
+  category: sport
+  difficulty: easy
+
+sport_3:
+  text: "Melyik ország nyerte a legtöbb labdarúgó-világbajnokságot?"
+  answer1: "Németország"
+  answer2: "Argentína"
+  answer3: "Olaszország"
+  answer4: "Brazília"
+  correct_answer: 4
+  category: sport
+  difficulty: medium
+
+sport_4:
+  text: "Melyik városban rendezték a 2008-as nyári olimpiai játékokat?"
+  answer1: "Peking"
+  answer2: "Athén"
+  answer3: "London"
+  answer4: "Sydney"
+  correct_answer: 1
+  category: sport
+  difficulty: medium
+
+sport_5:
+  text: "Melyik Formula–1-es pályán található a híres Eau Rouge kanyar?"
+  answer1: "Monza"
+  answer2: "Silverstone"
+  answer3: "Spa-Francorchamps"
+  answer4: "Suzuka"
+  correct_answer: 3
+  category: sport
+  difficulty: hard
+
+# --- TÖRTÉNELEM ---
+history_1:
+  text: "Melyik évben tört ki a pesti forradalom és szabadságharc a 19. században?"
+  answer1: "1848"
+  answer2: "1867"
+  answer3: "1914"
+  answer4: "1789"
+  correct_answer: 1
+  category: history
+  difficulty: easy
+
+history_2:
+  text: "Ki volt Magyarország első királya?"
+  answer1: "Árpád fejedelem"
+  answer2: "Szent László"
+  answer3: "Hunyadi Mátyás"
+  answer4: "Szent István"
+  correct_answer: 4
+  category: history
+  difficulty: easy
+
+history_3:
+  text: "Melyik évben omlott le a berlini fal?"
+  answer1: "1985"
+  answer2: "1989"
+  answer3: "1991"
+  answer4: "1993"
+  correct_answer: 2
+  category: history
+  difficulty: medium
+
+history_4:
+  text: "Ki adta ki az Aranybullát 1222-ben?"
+  answer1: "IV. Béla"
+  answer2: "Könyves Kálmán"
+  answer3: "II. András"
+  answer4: "Nagy Lajos"
+  correct_answer: 3
+  category: history
+  difficulty: medium
+
+history_5:
+  text: "Melyik évben zajlott a thermopülai csata?"
+  answer1: "Kr. e. 490"
+  answer2: "Kr. e. 480"
+  answer3: "Kr. e. 431"
+  answer4: "Kr. e. 331"
+  correct_answer: 2
+  category: history
+  difficulty: hard
+
+# --- GAMING ---
+gaming_1:
+  text: "Melyik játékban bányásznak és építenek blokkokból a játékosok?"
+  answer1: "Fortnite"
+  answer2: "Minecraft"
+  answer3: "Overwatch"
+  answer4: "Valorant"
+  correct_answer: 2
+  category: gaming
+  difficulty: easy
+
+gaming_2:
+  text: "Hogy hívják a The Legend of Zelda sorozat zöld ruhás főhősét?"
+  answer1: "Link"
+  answer2: "Zelda"
+  answer3: "Ganondorf"
+  answer4: "Mario"
+  correct_answer: 1
+  category: gaming
+  difficulty: easy
+
+gaming_3:
+  text: "Melyik stúdió fejlesztette a The Witcher 3: Wild Hunt című játékot?"
+  answer1: "Bethesda"
+  answer2: "BioWare"
+  answer3: "FromSoftware"
+  answer4: "CD Projekt Red"
+  correct_answer: 4
+  category: gaming
+  difficulty: medium
+
+gaming_4:
+  text: "Mi a főszereplő neve a Half-Life sorozatban?"
+  answer1: "Master Chief"
+  answer2: "Solid Snake"
+  answer3: "Gordon Freeman"
+  answer4: "Nathan Drake"
+  correct_answer: 3
+  category: gaming
+  difficulty: medium
+
+gaming_5:
+  text: "Melyik évben jelent meg az eredeti PlayStation konzol Japánban?"
+  answer1: "1992"
+  answer2: "1994"
+  answer3: "1996"
+  answer4: "1998"
+  correct_answer: 2
+  category: gaming
+  difficulty: hard
+
+# --- IRODALOM ---
+literature_1:
+  text: "Ki írta az Egri csillagok című regényt?"
+  answer1: "Jókai Mór"
+  answer2: "Mikszáth Kálmán"
+  answer3: "Gárdonyi Géza"
+  answer4: "Móricz Zsigmond"
+  correct_answer: 3
+  category: literature
+  difficulty: easy
+
+literature_2:
+  text: "Ki a Rómeó és Júlia szerzője?"
+  answer1: "William Shakespeare"
+  answer2: "Charles Dickens"
+  answer3: "Victor Hugo"
+  answer4: "Johann Wolfgang von Goethe"
+  correct_answer: 1
+  category: literature
+  difficulty: easy
+
+literature_3:
+  text: "Ki írta az 1984 című disztópikus regényt?"
+  answer1: "Aldous Huxley"
+  answer2: "Ray Bradbury"
+  answer3: "H. G. Wells"
+  answer4: "George Orwell"
+  correct_answer: 4
+  category: literature
+  difficulty: medium
+
+literature_4:
+  text: "Melyik magyar költő írta a Toldi című elbeszélő költeményt?"
+  answer1: "Petőfi Sándor"
+  answer2: "Arany János"
+  answer3: "Vörösmarty Mihály"
+  answer4: "Ady Endre"
+  correct_answer: 2
+  category: literature
+  difficulty: medium
+
+literature_5:
+  text: "Melyik magyar író kapta meg a 2002-es irodalmi Nobel-díjat?"
+  answer1: "Márai Sándor"
+  answer2: "Esterházy Péter"
+  answer3: "Kertész Imre"
+  answer4: "Nádas Péter"
+  correct_answer: 3
+  category: literature
+  difficulty: hard
+
+# --- TUDOMÁNY ---
+science_1:
+  text: "Mi a víz kémiai képlete?"
+  answer1: "CO2"
+  answer2: "H2O"
+  answer3: "O2"
+  answer4: "NaCl"
+  correct_answer: 2
+  category: science
+  difficulty: easy
+
+science_2:
+  text: "Melyik bolygó van a legközelebb a Naphoz?"
+  answer1: "Vénusz"
+  answer2: "Mars"
+  answer3: "Föld"
+  answer4: "Merkúr"
+  correct_answer: 4
+  category: science
+  difficulty: easy
+
+science_3:
+  text: "Mi az arany vegyjele a periódusos rendszerben?"
+  answer1: "Au"
+  answer2: "Ag"
+  answer3: "Fe"
+  answer4: "Cu"
+  correct_answer: 1
+  category: science
+  difficulty: medium
+
+science_4:
+  text: "Mi az elektromos ellenállás SI-mértékegysége?"
+  answer1: "Volt"
+  answer2: "Amper"
+  answer3: "Ohm"
+  answer4: "Watt"
+  correct_answer: 3
+  category: science
+  difficulty: medium
+
+science_5:
+  text: "Körülbelül mekkora a fény sebessége vákuumban?"
+  answer1: "150 000 km/s"
+  answer2: "300 000 km/s"
+  answer3: "450 000 km/s"
+  answer4: "1 000 000 km/s"
+  correct_answer: 2
+  category: science
+  difficulty: hard
+
+# --- BIOLÓGIA ---
+biology_1:
+  text: "Melyik szerv pumpálja a vért az emberi testben?"
+  answer1: "Tüdő"
+  answer2: "Máj"
+  answer3: "Szív"
+  answer4: "Vese"
+  correct_answer: 3
+  category: biology
+  difficulty: easy
+
+biology_2:
+  text: "Melyik gázt termelik a növények a fotoszintézis során?"
+  answer1: "Oxigén"
+  answer2: "Szén-dioxid"
+  answer3: "Nitrogén"
+  answer4: "Metán"
+  correct_answer: 1
+  category: biology
+  difficulty: easy
+
+biology_3:
+  text: "Melyik sejtalkotót nevezik a sejt erőművének?"
+  answer1: "Riboszóma"
+  answer2: "Golgi-készülék"
+  answer3: "Lizoszóma"
+  answer4: "Mitokondrium"
+  correct_answer: 4
+  category: biology
+  difficulty: medium
+
+biology_4:
+  text: "Hány pár kromoszóma található egy egészséges emberi testi sejtben?"
+  answer1: "21"
+  answer2: "23"
+  answer3: "24"
+  answer4: "46"
+  correct_answer: 2
+  category: biology
+  difficulty: medium
+
+biology_5:
+  text: "Melyik fehérje felelős az oxigén szállításáért a vörösvértestekben?"
+  answer1: "Kollagén"
+  answer2: "Inzulin"
+  answer3: "Hemoglobin"
+  answer4: "Keratin"
+  correct_answer: 3
+  category: biology
+  difficulty: hard

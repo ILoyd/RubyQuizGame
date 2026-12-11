@@ -15,47 +15,30 @@
     </div>
     <div class="form-group">
       <p>Kérdés kategóriák</p>
-      <div class="checkbox-group">
+      <div class="checkbox-group" data-controller="categories">
         <% @categories.each do |category| %>
-          <label><%= f.check_box :categories, {multiple: true}, category.name, nil %> <%= category.name %></label>
+          <label>
+            <%= f.check_box :categories,
+              {
+                multiple: true,
+                data: {
+                  categories_target: "checkbox",
+                  action: "change->categories#toggleOne"
+                }
+              },
+              category.name,
+              nil %>
+              <%= category.name %>
+          </label>
         <% end %>
-        <label><input type="checkbox" id="select-all-categories"> Összes </label>
+        <label>
+          <input type="checkbox" id="select-all-categories"
+            data-categories-target="selectAll"
+            data-action="change->categories#toggleAll">
+          Összes
+        </label>
       </div>
     </div>
     <%= f.submit "Játék Indítás", class: "btn-blue" %>
   <% end %>
 </div>
-
-<script>
-  const selectAllBtn = document.getElementById('select-all-categories');
-  const categoryCheckboxes = document.querySelectorAll('input[name="score[categories][]"]');
-
-  function updateRequiredState() {
-      const isAnyChecked = Array.from(categoryCheckboxes).some(cb => cb.checked);
-      
-      categoryCheckboxes.forEach(cb => {
-        cb.required = !isAnyChecked;
-      });
-  }
-
-  categoryCheckboxes.forEach(cb => {
-    cb.addEventListener('change', function(){
-      updateRequiredState();
-      if (selectAllBtn && !this.checked) {
-        selectAllBtn.checked = false;
-      }
-    });
-  });
-
-  if(selectAllBtn)
-  {
-    selectAllBtn.addEventListener('click', function() {
-      categoryCheckboxes.forEach(function(checkbox) {
-        checkbox.checked = selectAllBtn.checked;
-      });
-      updateRequiredState();
-    });
-  }
-
-  updateRequiredState();
-</script>

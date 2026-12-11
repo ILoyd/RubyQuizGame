@@ -1,7 +1,22 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
-one:
-  name: MyString
+film:
+  name: Film
 
-two:
-  name: MyString
+sport:
+  name: Sport
+
+history:
+  name: Történelem
+
+gaming:
+  name: Gaming
+
+literature:
+  name: Irodalom
+
+science:
+  name: Tudomány
+
+biology:
+  name: Biológia
